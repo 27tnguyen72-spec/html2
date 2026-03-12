@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Design Portfolio | Studio</title>
+    <style>
+        /* Modern Masonry/Grid Layout */
+        .design-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            grid-auto-rows: 10px; /* Base for masonry sizing */
+            gap: 20px;
+        }
+
+        .design-card {
+            background: var(--bg-accent);
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid var(--muted-blue);
+            transition: all 0.3s ease;
+            margin-bottom: 10px;
+        }
+
+        .design-card img {
+            width: 100%;
+            display: block;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .design-card:hover {
+            border-color: var(--accent-blue);
+            box-shadow: 0 10px 30px rgba(77, 171, 247, 0.15);
+        }
+
+        .design-card:hover img {
+            transform: scale(1.05);
+        }
+
+        .design-info {
+            padding: 1.5rem;
+        }
+
+        .design-info h3 {
+            margin: 0 0 0.5rem 0;
+            color: var(--accent-blue);
+            font-size: 1.1rem;
+        }
+
+        .design-info p {
+            margin: 0;
+            font-size: 0.85rem;
+            color: #8b949e;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="photography.html">Photography</a>
+        <a href="design.html">Design</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="container">
+        <header style="margin-bottom: 3rem;">
+            <h1 style="font-size: 2.5rem; letter-spacing: 3px;">DESIGN WORK</h1>
+            <p style="color: #8b949e;">Visual identities, digital composites, and color theory explorations.</p>
+        </header>
+
+        <div class="design-gallery">
+            
+            <div class="design-card">
+                <img src="design1.png" alt="Color Gradient Study">
+                <div class="design-info">
+                    <h3>Gradient Theory</h3>
+                    <p>An exploration of soft transitions between organic pastel tones.</p>
+                </div>
+            </div>
+
+            <div class="design-card">
+                <img src="design2.png" alt="Geometric Logo Design">
+                <div class="design-info">
+                    <h3>Geometric Identity</h3>
+                    <p>Symmetry and rhythm through layered floral-inspired vectors.</p>
+                </div>
+            </div>
+
+            <div class="design-card">
+                <img src="design3.jpg" alt="Laufey Visual Composite">
+                <div class="design-info">
+                    <h3>Visual Storytelling</h3>
+                    <p>A cinematic digital collage exploring music and atmosphere.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 Midnight Studio. All Rights Reserved.
+    </footer>
+
+</body>
+</html>

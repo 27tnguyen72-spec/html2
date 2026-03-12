@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title>Home | Studio</title>
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="photography.html">Photography</a>
+        <a href="design.html">Design</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="container">
+        <header style="text-align: center; padding: 40px 0;">
+            <h1 style="color: var(--accent-blue); letter-spacing: 8px;">WELCOME TO MY STUDIO</h1>
+        </header>
+
+        <div class="slideshow">
+            <div class="slide active" style="background-image: url('home1.jpg')"></div>
+            <div class="slide" style="background-image: url('home2.jpg')"></div>
+            <div class="slide" style="background-image: url('home3.jpg')"></div>
+            <div class="slide" style="background-image: url('photo1.jpg')"></div>
+            <div class="slide" style="background-image: url('design3.jpg')"></div>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-item">
+                <img src="home1.jpg" alt="Home 1">
+                <p>Capturing the essence of the moment through unique perspectives.</p>
+            </div>
+            <div class="service-item">
+                <img src="home2.jpg" alt="Home 2">
+                <p>Exploring the balance between subject and environment.</p>
+            </div>
+            <div class="service-item">
+                <img src="home3.jpg" alt="Home 3">
+                <p>Visual storytelling with a modern, clean aesthetic.</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let current = 0;
+        const slides = document.querySelectorAll('.slide');
+        setInterval(() => {
+            slides[current].classList.remove('active');
+            current = (current + 1) % slides.length;
+            slides[current].classList.add('active');
+        }, 3000);
+    </script>
+</body>
+</html>
